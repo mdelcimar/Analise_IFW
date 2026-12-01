@@ -1,0 +1,2 @@
+"timestamp","dns_host","client_ip","client_port","domain","view","query_type","flags","dns_server","parse_error"
+"2026-11-19T00:01:38.560488-03:00","ns2","10.0.2.153","58549","codex-cloud-backend.chatgpt.com","internal","HTTPS","+E(0)","192.168.1.251",""

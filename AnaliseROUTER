@@ -1,0 +1,34 @@
+Start analise:2026-11-07T00:05:40-03:00
+stop analise:2026-11-19T00:01:48-03:00
+
+"channel"
+"firewall"
+"ips"
+"vpn"
+
+"action"
+"allow"
+"deny"
+
+"protocol"
+"gre"
+"icmp"
+"ipsec"
+"tcp"
+"udp"
+
+"service"
+analise das conexoes ou portas
+
+"input_zone"
+analisar zona dentro
+
+"output_zone"
+analisar zona fora
+
+"geoip_source"
+analisar de onde vem
+
+"geoip_destination"
+analisar para onde vai
+

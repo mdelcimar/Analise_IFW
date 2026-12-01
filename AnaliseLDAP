@@ -1,0 +1,13 @@
+Start time: 2026-10-22T14:29:17.535522-03:00
+end time: 2026-11-05T16:12:15-03:00
+
+"host"
+"ns1 / ldap1"
+"ns2 / ldap2"
+
+"operation"
+"ADD"
+"BIND"
+"DEL"
+"MOD"
+"SRCH"

@@ -1,0 +1,2 @@
+"timestamp","host","log_type","event_timestamp","module","severity","pid","client_ip","client_port","error_code","message","referer","server_name","server_port","parse_error"
+"2026-10-22T14:37:25.022568-03:00","web","apache_error","Thu Oct 22 14:37:20.870432 2026","ssl","info","2702","10.0.1.25","59322","AH01964","Connection to child 5 established (server 100-anos-visita-einstein.on.br:443)","","100-anos-visita-einstein.on.br","443",""

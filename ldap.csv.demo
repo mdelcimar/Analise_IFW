@@ -1,0 +1,2 @@
+"timestamp","host","pid","event_type","connection_id","operation_id","operation","fd","remote_address","base","scope","deref","filter","attributes","tag","error_code","query_time","elapsed_time","entries","text","message","parse_error"
+"2026-10-22T14:29:17.535522-03:00","ns1","821","operation","2338437","1","SRCH","","","dc=on,dc=br","2","0","(uid=rayff.desouza@nottingham.ac.uk)","","","","","","","","conn=2338437 op=1 SRCH base=""dc=on,dc=br"" scope=2 deref=0 filter=""(uid=rayff.desouza@nottingham.ac.uk)""",""

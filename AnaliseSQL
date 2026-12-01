@@ -1,0 +1,33 @@
+Start time: 2026-10-22T14:38:52.412362-03:00
+Stop time: 2026-11-05T12:31:51.057111-03:00
+
+"event_type"
+"command"
+"connection"
+"disconnect"
+"empty"
+"query"
+"server_info"
+"sql_continuation"
+
+"Query"
+"Close stmt"
+"command"
+"Connect"
+"Execute"
+"Field List"
+"Init DB"
+"Prepare"
+"Quit"
+"Refresh"
+
+"user"
+"bdbackup"
+"dashboard"
+"debian-sys-maint"
+"ldap"
+"magneticos"
+"ocomon"
+"root"
+"simule"
+"webdtin"

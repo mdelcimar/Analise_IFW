@@ -1,0 +1,163 @@
+Start time: 2026-11-05T16:16:14.831390-03:00
+End time: 2026-11-19T00:01:38.560488-03:00
+
+Analisador DNS: `analisar_dns.R`. Para uma previa sem ler o arquivo inteiro,
+execute `Rscript analisar_dns.R --workers 12 --max-linhas 100`. Sem
+`--max-linhas`, os graficos gerais usam o arquivo completo.
+
+O analisador tambem cria `dns_mca_individuos.png` e
+`dns_mca_categorias.png` (MCA das categorias `dns_host`, `view`, `query_type`
+e `flags`) e `dns_pca_ips.png` (PCA de contagens por IP, dominios distintos
+e proporcoes dos tipos de consulta). Os graficos multivariados usam as
+primeiras 5.000 linhas por padrao; `--max-linhas 100` limita toda a execucao
+a 100 registros para uma previa sem ler o restante do arquivo.
+
+Analise de colunas
+"dns_host"
+"ns1"
+"ns2"
+
+"client_ip"
+IPs de origem. Volume ou pico pode indicar atividade automatizada, mas nao
+confirma forca bruta.
+
+"domain"
+Dominios consultados. Muitos nomes diferentes podem indicar enumeracao, mas
+nao confirmam ataque sem dados de respostas como NXDOMAIN.
+
+"view"
+internal
+external
+
+"query_type" 
+Tipo DNS solicitado (QTYPE); a legenda gerada descreve cada tipo observado.
+Valores "internal"/"external" nessa coluna indicam provavel desalinhamento,
+nao sao QTYPEs.
+"A"
+"A6"
+"AAAA"
+"AFSDB"
+"AMTRELAY"
+"ANY"
+"APL"
+"ATMA"
+"AVC"
+"BRID"
+"CAA"
+"CDNSKEY"
+"CDS"
+"CERT"
+"CNAME"
+"CSYNC"
+"DHCID"
+"DLV"
+"DNAME"
+"DNSKEY"
+"DOA"
+"DS"
+"DSYNC"
+"EID"
+"EUI48"
+"EUI64"
+"external"
+"GID"
+"GPOS"
+"HHIT"
+"HINFO"
+"HIP"
+"HTTPS"
+"internal"
+"IPSECKEY"
+"ISDN"
+"IXFR"
+"KEY"
+"KX"
+"L32"
+"L64"
+"LOC"
+"LP"
+"MB"
+"MD"
+"MF"
+"MG"
+"MINFO"
+"MR"
+"MX"
+"NAPTR"
+"NID"
+"NIMLOC"
+"NINFO"
+"NS"
+"NSAP"
+"NSAP-PTR"
+"NSEC"
+"NSEC3"
+"NSEC3PARAM"
+"NULL"
+"NXT"
+"OPENPGPKEY"
+"PTR"
+"PX"
+"RESINFO"
+"RKEY"
+"RP"
+"RRSIG"
+"RT"
+"SIG"
+"SINK"
+"SMIMEA"
+"SOA"
+"SPF"
+"SRV"
+"SSHFP"
+"SVCB"
+"TA"
+"TALINK"
+"TLSA"
+"TXT"
+"TYPE263"
+"TYPE264"
+"TYPE54"
+"TYPE61440"
+"TYPE69"
+"TYPE70"
+"UID"
+"UINFO"
+"UNSPEC"
+"URI"
+"WALLET"
+"WKS"
+"X25"
+"ZONEMD"
+
+"flags"
+Flags do log BIND: + e - indicam Recursion Desired; E(n) indica versao EDNS;
+D, C, S, T, V e K sao bits/opcoes descritos em README_dns.md.
+"+"
+"-"
+"A"
+"+C"
+"-C"
+"+E(0)"
+"-E(0)"
+"-E(0)C"
+"-E(0)CK"
+"-E(0)CV"
+"+E(0)D"
+"-E(0)D"
+"+E(0)DC"
+"-E(0)DC"
+"-E(0)DCK"
+"-E(0)DCV"
+"+E(0)DK"
+"-E(0)DK"
+"+E(0)DV"
+"-E(0)DV"
+"+E(0)K"
+"-E(0)K"
+"+E(0)T"
+"-E(0)T"
+"+E(0)V"
+"PTR"
+"+T"
+"-T"

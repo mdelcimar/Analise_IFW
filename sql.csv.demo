@@ -1,0 +1,2 @@
+"timestamp","host","event_type","connection_id","command","user","database","query_type","sql_text","server_version","server_port","socket_path","message","parse_error"
+"2026-10-22T14:38:52.412362-03:00","bd","sql_continuation","","","","","","a.sistema as area, a.sis_email as area_email, a.sis_atende as sis_atende,","","","","a.sistema as area, a.sis_email as area_email, a.sis_atende as sis_atende,",""
